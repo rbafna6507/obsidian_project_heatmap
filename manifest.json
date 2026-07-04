@@ -1,0 +1,10 @@
+{
+  "id": "project-heatmap",
+  "name": "Project Heatmap",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "GitHub-style multi-project activity heatmap with GitHub and daily note integration.",
+  "author": "rbafna",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
